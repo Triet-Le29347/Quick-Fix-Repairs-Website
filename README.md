@@ -5,7 +5,7 @@ independent electronics repair shop in Auburn, WA.
 
 ### [View the live site](https://quick-fix-command.base44.app/)
 
-**My role:** Developer | **Built with:** Base44
+**My role:** Developer and QA Test | **Built with:** Base44
 
 ## Homepage
 <img width="1904" height="914" alt="image" src="https://github.com/user-attachments/assets/7232619f-c65b-4ee2-bede-13a23253cf83" />
